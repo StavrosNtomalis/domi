@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Δομή - Αρχιτεκτονικό Γραφείο στην Πάτρα</title>
+  <meta name="description"
+    content="Αρχιτεκτονικό γραφείο «Δομή» στην Πάτρα. Μελέτες κατοικιών, επαγγελματικών χώρων και αποκαταστάσεων.">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+
+  <header>
+    <div class="container">
+      <p class="logo">
+        <a href="#top">
+          <svg class="logo-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" fill="none" stroke="#ffd27a" stroke-width="2.5" />
+            <rect x="12" y="12" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2.5" />
+          </svg>
+          Δομή
+        </a>
+      </p>
+
+      <button class="nav-toggle" type="button" aria-expanded="false">☰ Μενού</button>
+
+      <nav id="site-nav">
+        <a href="#about">Το γραφείο</a>
+        <a href="#core">Προσέγγιση</a>
+        <a href="#projects">Έργα</a>
+        <a href="#gallery">Αρχείο</a>
+        <a href="#contact">Επικοινωνία</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <picture>
+            <source type="image/webp" srcset="images/arch-hero-480.webp 480w, images/arch-hero-768.webp 768w, images/arch-hero-1200.webp 1200w, images/arch-hero-1600.webp 1600w" sizes="(max-width: 768px) 200vw, 100vw">
+            <img class="hero-img" src="images/arch-hero-1200.jpg" srcset="images/arch-hero-480.jpg 480w, images/arch-hero-768.jpg 768w, images/arch-hero-1200.jpg 1200w, images/arch-hero-1600.jpg 1600w" sizes="(max-width: 768px) 200vw, 100vw"
+                 width="1200" height="675" loading="eager" decoding="async"
+                 alt="Διώροφη κατοικία από ξύλο και πέτρα με κήπο">
+          </picture>
+
+      <div class="hero-content">
+        <p class="hero-tag">Αρχιτεκτονικό Γραφείο · Πάτρα</p>
+        <h1>Αρχιτεκτονική με μέτρο και φως</h1>
+        <p>Μελέτες κατοικιών, επαγγελματικών χώρων και αποκαταστάσεων στη Δυτική Ελλάδα.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="cta">Κλείστε ραντεβού</a>
+          <a href="#projects" class="cta cta-2">Δείτε τα έργα</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Το γραφείο</h2>
+      <div class="about-content">
+        <figure class="about-img">
+          <picture>
+            <source type="image/webp" srcset="images/arch-studio-480.webp 480w, images/arch-studio-768.webp 768w, images/arch-studio-1200.webp 1200w" sizes="(max-width: 768px) 92vw, 45vw">
+            <img src="images/arch-studio-1200.jpg" srcset="images/arch-studio-480.jpg 480w, images/arch-studio-768.jpg 768w, images/arch-studio-1200.jpg 1200w" sizes="(max-width: 768px) 92vw, 45vw"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Λευκή μακέτα σύγχρονης κατοικίας">
+          </picture>
+          <figcaption>Μακέτα μελέτης στο γραφείο μας, στην οδό Μαιζώνος</figcaption>
+        </figure>
+
+        <div class="about-text">
+          <p>Το αρχιτεκτονικό γραφείο <strong>Δομή</strong> ιδρύθηκε στην Πάτρα το 2012. Ασχολούμαστε με τον σχεδιασμό νέων κατοικιών, τη διαμόρφωση χώρων εργασίας και την αποκατάσταση παλαιών κτιρίων.</p>
+          <p>Κάθε μελέτη ξεκινά από το οικόπεδο, τον προσανατολισμό και τις ανάγκες των ανθρώπων που θα ζήσουν ή θα δουλέψουν στον χώρο. Προτιμούμε καθαρές γραμμές, φυσικό φωτισμό και υλικά που αντέχουν στον χρόνο.</p>
+          <ul class="stats">
+            <li><strong>2012</strong> έτος ίδρυσης</li>
+            <li><strong>45+</strong> ολοκληρωμένα έργα</li>
+            <li><strong>4</strong> αρχιτέκτονες &amp; μηχανικοί</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="core">
+      <div class="core-grid">
+        <article class="approach-design">
+          <h2>Μελέτη &amp; Σχεδιασμός</h2>
+          <p>Ξεκινάμε με αποτύπωση, ανάλυση του περιβάλλοντος και προκαταρκτικές κατόψεις. Εξετάζουμε τον φυσικό αερισμό, τη σκίαση και τη σωστή εκμετάλλευση κάθε τετραγωνικού πριν προχωρήσουμε στην οριστική μελέτη.</p>
+        </article>
+        <article class="approach-build">
+          <h2>Επίβλεψη &amp; Υλοποίηση</h2>
+          <p>Αναλαμβάνουμε την έκδοση οικοδομικών αδειών, τις μελέτες εφαρμογής και τη συστηματική επίβλεψη στο εργοτάξιο, σε άμεση συνεργασία με τα συνεργεία μέχρι την παράδοση του έργου.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Επιλεγμένα έργα</h2>
+      <p>Ενδεικτικές μελέτες και κατασκευές των τελευταίων ετών.</p>
+
+      <article class="card card-featured">
+        <picture>
+            <source type="image/webp" srcset="images/arch-villa-480.webp 480w, images/arch-villa-768.webp 768w, images/arch-villa-1200.webp 1200w" sizes="(max-width: 768px) 92vw, 45vw">
+            <img src="images/arch-villa-1200.jpg" srcset="images/arch-villa-480.jpg 480w, images/arch-villa-768.jpg 768w, images/arch-villa-1200.jpg 1200w" sizes="(max-width: 768px) 92vw, 45vw"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Λευκή διώροφη κατοικία με πισίνα">
+          </picture>
+        <div class="card-body">
+          <p class="card-tag">Επιλεγμένο έργο</p>
+          <h3>Κατοικία στο Ρίο</h3>
+          <p>Μονοκατοικία 240 τ.μ. σε δύο επίπεδα, με καθαρούς λευκούς όγκους, ξύλινες οροφές στα στέγαστρα και πισίνα στην αυλή.</p>
+          <p class="project-meta">Κατοικία · Ολοκληρωμένο 2024</p>
+        </div>
+      </article>
+
+      <ul class="cards">
+        <li class="card">
+          <span class="badge">ΝΕΟ</span>
+          <picture>
+            <source type="image/webp" srcset="images/arch-renovation-480.webp 480w, images/arch-renovation-768.webp 768w, images/arch-renovation-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px">
+            <img src="images/arch-renovation-1200.jpg" srcset="images/arch-renovation-480.jpg 480w, images/arch-renovation-768.jpg 768w, images/arch-renovation-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Λιθόκτιστο κτίριο με σιδερένιο μπαλκόνι">
+          </picture>
+          <div class="card-body">
+            <p class="card-tag">Αποκατάσταση</p>
+            <h3>Λιθόκτιστο στην Άνω Πόλη</h3>
+            <p>Επανάχρηση διώροφου πέτρινου κτιρίου του 1930 με συντήρηση της λιθοδομής και του σιδερένιου μπαλκονιού.</p>
+            <p class="project-meta">165 τ.μ. · 2024</p>
+          </div>
+        </li>
+        <li class="card">
+          <picture>
+            <source type="image/webp" srcset="images/arch-office-480.webp 480w, images/arch-office-768.webp 768w, images/arch-office-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px">
+            <img src="images/arch-office-1200.jpg" srcset="images/arch-office-480.jpg 480w, images/arch-office-768.jpg 768w, images/arch-office-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Χώρος γραφείων με εμφανές τούβλο και μεταλλική σκάλα">
+          </picture>
+          <div class="card-body">
+            <p class="card-tag">Επαγγελματικός χώρος</p>
+            <h3>Γραφεία στην Πάτρα</h3>
+            <p>Διαμόρφωση ορόφου για εταιρεία πληροφορικής με κοινούς πάγκους εργασίας και φυσικό φως.</p>
+            <p class="project-meta">310 τ.μ. · 2023</p>
+          </div>
+        </li>
+        <li class="card">
+          <picture>
+            <source type="image/webp" srcset="images/arch-courtyard-480.webp 480w, images/arch-courtyard-768.webp 768w, images/arch-courtyard-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px">
+            <img src="images/arch-courtyard-1200.jpg" srcset="images/arch-courtyard-480.jpg 480w, images/arch-courtyard-768.jpg 768w, images/arch-courtyard-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Αυλή με ξύλινη πέργκολα και φυτά">
+          </picture>
+          <div class="card-body">
+            <p class="card-tag">Υπαίθριος χώρος</p>
+            <h3>Αυλή στα Βραχνέικα</h3>
+            <p>Ανασχεδιασμός κήπου και ημιυπαίθριου χώρου με ξύλινη πέργκολα και μεσογειακή φύτευση.</p>
+            <p class="project-meta">190 τ.μ. · 2023</p>
+          </div>
+        </li>
+        <li class="card">
+          <picture>
+            <source type="image/webp" srcset="images/arch-coast-480.webp 480w, images/arch-coast-768.webp 768w, images/arch-coast-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px">
+            <img src="images/arch-coast-1200.jpg" srcset="images/arch-coast-480.jpg 480w, images/arch-coast-768.jpg 768w, images/arch-coast-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 360px, 280px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Ισόγεια λευκή κατοικία με στέγαστρο και πισίνα">
+          </picture>
+          <div class="card-body">
+            <p class="card-tag">Κατοικία</p>
+            <h3>Εξοχικό στην Αιγιάλεια</h3>
+            <p>Ισόγεια κατοικία με βαθιά στέγαστρα για ηλιοπροστασία και μεγάλα ανοίγματα προς την πισίνα.</p>
+            <p class="project-meta">140 τ.μ. · 2022</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Υλικά &amp; Λεπτομέρειες</h2>
+      <div class="gallery">
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="images/arch-courtyard-480.webp 480w, images/arch-courtyard-768.webp 768w, images/arch-courtyard-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px">
+            <img src="images/arch-courtyard-1200.jpg" srcset="images/arch-courtyard-480.jpg 480w, images/arch-courtyard-768.jpg 768w, images/arch-courtyard-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Ξύλινη πέργκολα σε αυλή">
+          </picture>
+          <figcaption>Ξύλο και φυσική σκίαση</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="images/arch-renovation-480.webp 480w, images/arch-renovation-768.webp 768w, images/arch-renovation-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px">
+            <img src="images/arch-renovation-1200.jpg" srcset="images/arch-renovation-480.jpg 480w, images/arch-renovation-768.jpg 768w, images/arch-renovation-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Λιθοδομή και σιδερένιο κάγκελο μπαλκονιού">
+          </picture>
+          <figcaption>Πέτρα και σίδερο</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="images/arch-office-480.webp 480w, images/arch-office-768.webp 768w, images/arch-office-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px">
+            <img src="images/arch-office-1200.jpg" srcset="images/arch-office-480.jpg 480w, images/arch-office-768.jpg 768w, images/arch-office-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Χώρος εργασίας με ξύλινους πάγκους και τούβλο">
+          </picture>
+          <figcaption>Τούβλο, μέταλλο και ξύλο</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="images/arch-studio-480.webp 480w, images/arch-studio-768.webp 768w, images/arch-studio-1200.webp 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px">
+            <img src="images/arch-studio-1200.jpg" srcset="images/arch-studio-480.jpg 480w, images/arch-studio-768.jpg 768w, images/arch-studio-1200.jpg 1200w" sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 300px"
+                 width="1200" height="800" loading="lazy" decoding="async"
+                 alt="Αρχιτεκτονική μακέτα κατοικίας">
+          </picture>
+          <figcaption>Μελέτη σε κλίμακα</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Επικοινωνία &amp; Ραντεβού</h2>
+      <div class="contact-grid">
+
+        <form action="#" method="post" id="booking-form">
+          <p id="form-status"></p>
+          <p>
+            <label for="name">Ονοματεπώνυμο *</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="π.χ. Νίκος Αντωνίου" required>
+          </p>
+          <p>
+            <label for="phone">Τηλέφωνο *</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="π.χ. 6912345678" pattern="[0-9]{10}" required>
+          </p>
+          <div class="form-row">
+            <p>
+              <label for="time">Προτιμώμενη ώρα *</label>
+              <select id="time" name="time" required>
+                <option value="">Επιλέξτε</option>
+                <option>10:00</option>
+                <option>12:00</option>
+                <option>14:00</option>
+                <option>17:00</option>
+                <option>18:30</option>
+              </select>
+            </p>
+            <p>
+              <label for="project">Είδος έργου *</label>
+              <select id="project" name="project" required>
+                <option value="">Επιλέξτε</option>
+                <option>Νέα κατοικία</option>
+                <option>Ανακαίνιση / Αποκατάσταση</option>
+                <option>Επαγγελματικός χώρος</option>
+                <option>Άλλη μελέτη</option>
+              </select>
+            </p>
+          </div>
+          <p>
+            <label for="msg">Σημειώσεις (προαιρετικά)</label>
+            <textarea id="msg" name="message" placeholder="π.χ. περιοχή οικοπέδου, περίπου τετραγωνικά"></textarea>
+          </p>
+          <p class="check">
+            <label><input type="checkbox" id="site-visit" name="site_visit"> Επιθυμώ επίσκεψη στον χώρο</label>
+          </p>
+          <button type="submit">Αποστολή αιτήματος</button>
+        </form>
+
+        <aside>
+          <address>
+            <strong>Αρχιτεκτονικό Γραφείο «Δομή»</strong><br>
+            Μαιζώνος 48, 262 21 Πάτρα<br>
+            Τηλ.: <a href="tel:+302610000000">2610 000 000</a><br>
+            Email: <a href="mailto:info@domi.example">info@domi.example</a>
+          </address>
+
+          <table>
+            <caption>Ώρες γραφείου</caption>
+            <thead>
+              <tr>
+                <th>Ημέρα</th>
+                <th>Ώρες</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Δευτέρα - Παρασκευή</td>
+                <td>09:30 - 18:00</td>
+              </tr>
+              <tr>
+                <td>Σάββατο</td>
+                <td>Κατόπιν ραντεβού</td>
+              </tr>
+              <tr>
+                <td>Κυριακή</td>
+                <td>Κλειστά</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=21.7200%2C38.2350%2C21.7500%2C38.2580&amp;layer=mapnik&amp;marker=38.2466%2C21.7346"
+              title="Χάρτης με την τοποθεσία του γραφείου στην Πάτρα" loading="lazy"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Δομή</strong> · Αρχιτεκτονικό Γραφείο στην Πάτρα</p>
+    <nav>
+      <a href="#about">Το γραφείο</a>
+      <a href="#projects">Έργα</a>
+      <a href="#contact">Επικοινωνία</a>
+    </nav>
+    <small>&copy; 2026 Δομή.</small>
+  </footer>
+
+  <a href="#top" class="back-to-top">⬆ Επιστροφή στην αρχή</a>
+
+</body>
+</html>
